@@ -3,7 +3,19 @@
   "upload_type": "dataset",
   "description": "<p>Python code and a de-identified case-level table (one row per examination, n = 2100, case codes assigned at random) behind the manuscript on dose, body size (water-equivalent diameter), size-specific dose estimate, noise, noise power spectrum and Noise2Void/BM3D denoising in the K-LDCT chest low-dose CT dataset. No CT images are included; images can be shared for academic purposes on formal request to the corresponding author, subject to ethics committee approval and a data use agreement.</p><p>Licences: code MIT, table and data dictionary CC BY 4.0.</p>",
   "creators": [
-    { "name": "Bui, Ha Ngoc" }
+    {"name": "Cao, Chinh Van", "affiliation": "Vietnam National Cancer Hospital (K Hospital), Hanoi, Vietnam; Hanoi Medical College, Hanoi, Vietnam"},
+    {"name": "Le, Quang Van", "affiliation": "Vietnam National Cancer Hospital (K Hospital), Hanoi, Vietnam; Hanoi Medical University, Hanoi, Vietnam"},
+    {"name": "Bui, Ha Ngoc", "affiliation": "Hanoi University of Science and Technology, Hanoi, Vietnam"},
+    {"name": "Tran, Toan Ngoc", "affiliation": "Vietnam Atomic Energy Institute, Hanoi, Vietnam"},
+    {"name": "Tran, Duong Thuy", "affiliation": "Electric Power University, Hanoi, Vietnam"},
+    {"name": "Doan, Long Manh", "affiliation": "Electric Power University, Hanoi, Vietnam"},
+    {"name": "Ngo, Lam Le", "affiliation": "Vietnam National Cancer Hospital (K Hospital), Hanoi, Vietnam"},
+    {"name": "Tran, Dung Van", "affiliation": "Vietnam National Cancer Hospital (K Hospital), Hanoi, Vietnam; Hanoi University of Public Health, Hanoi, Vietnam"},
+    {"name": "Nguyen, Kien Trung", "affiliation": "Vietnam National Cancer Hospital (K Hospital), Hanoi, Vietnam"},
+    {"name": "Dinh, Viet Hoang", "affiliation": "Vietnam National Cancer Hospital (K Hospital), Hanoi, Vietnam"},
+    {"name": "Dang, Phuc Dinh", "affiliation": "Vietnam National Cancer Hospital (K Hospital), Hanoi, Vietnam"},
+    {"name": "Nguyen, Kien Phan", "affiliation": "Hanoi University of Science and Technology, Hanoi, Vietnam"},
+    {"name": "Nguyen, Quang Thuong", "affiliation": "Vietnam Atomic Energy Institute, Hanoi, Vietnam"}
   ],
   "access_right": "open",
   "license": "cc-by-4.0",
@@ -12,5 +24,5 @@
   "related_identifiers": [
     { "identifier": "https://github.com/buiha0936/K-LDCT", "relation": "isSupplementTo", "scheme": "url" }
   ],
-  "notes": "Fill before publishing: creators' affiliation and ORCID (only if you have them), publication date, and the paper DOI (add as related identifier, relation isSupplementTo, scheme doi) once assigned."
+  "notes": "Fill before publishing: ORCID of authors (only if they have one), publication date, and the paper DOI (add as related identifier, relation isSupplementTo, scheme doi) once assigned."
 }

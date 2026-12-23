@@ -88,4 +88,4 @@ Please cite the paper (DOI pending) and this record (Zenodo DOI to be added: `10
 
 ## Contact
 
-Corresponding author: see the paper (the address is listed in its Data Availability statement).
+Corresponding author: Ha Ngoc Bui, Hanoi University of Science and Technology, Hanoi, Vietnam (the e-mail address is listed in the paper).
