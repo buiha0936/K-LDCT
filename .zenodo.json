@@ -23,6 +23,5 @@
   "keywords": ["low-dose CT", "lung cancer screening", "SSDE", "noise power spectrum", "Noise2Void", "BM3D"],
   "related_identifiers": [
     { "identifier": "https://github.com/buiha0936/K-LDCT", "relation": "isSupplementTo", "scheme": "url" }
-  ],
-  "notes": "Fill before publishing: ORCID of authors (only if they have one), publication date, and the paper DOI (add as related identifier, relation isSupplementTo, scheme doi) once assigned."
+  ]
 }

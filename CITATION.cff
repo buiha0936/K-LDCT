@@ -6,7 +6,7 @@ version: "1.0.0"
 # date-released: FILL (YYYY-MM-DD, the day you publish the release)
 license: "CC-BY-4.0"            # data; code is MIT (see LICENSE and README)
 repository-code: "https://github.com/buiha0936/K-LDCT"
-# doi: FILL (Zenodo version DOI, 10.5281/zenodo.XXXXXXX)
+doi: "10.5281/zenodo.25557608"
 authors:
   - family-names: "Cao"
     given-names: "Chinh Van"

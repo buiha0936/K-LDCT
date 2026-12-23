@@ -1,5 +1,7 @@
 # K-LDCT: analysis code and de-identified case-level metrics
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25557607.svg)](https://doi.org/10.5281/zenodo.25557607)
+
 Code and a per-case table behind the manuscript
 
 > Size-dependent noise, noise texture, and Noise2Void and BM3D denoising in a clinical low-dose chest CT dataset of 2100 patients from a lung cancer screening program in Vietnam (submitted to the Journal of Applied Clinical Medical Physics; DOI: to be added when assigned).
@@ -84,7 +86,7 @@ Every private absolute path was replaced by a placeholder in capitals (`KLDCT_RO
 
 ## Citation
 
-Please cite the paper (DOI pending) and this record (Zenodo DOI to be added: `10.5281/zenodo.XXXXXXX`). See `CITATION.cff`.
+Please cite the paper (DOI pending) and this record (Zenodo version 1.0.0 DOI: [10.5281/zenodo.25557608](https://doi.org/10.5281/zenodo.25557608); concept DOI for all versions: [10.5281/zenodo.25557607](https://doi.org/10.5281/zenodo.25557607)). See `CITATION.cff`.
 
 ## Contact
 
