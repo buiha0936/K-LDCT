@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.nii
+*.nii.gz
+*.dcm
+*.ima
+*.npz
+*.npy
+*.pt
+*.env
+*.key
+*.pem
+id_map*.csv
+*crosswalk*
+*PRIVATE*
+RELEASE_CHECKLIST.md

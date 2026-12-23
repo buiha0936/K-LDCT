@@ -1,0 +1,11 @@
+# Environment for data/ + code/reproduce_headline_numbers.py (case-table analysis only, no images).
+# Versions below were READ from the local conda env "imgproc" where the reproduction check was run (not installed or changed).
+name: kldct-table
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - numpy=2.4.2
+  - pandas=3.0.1
+  - scipy=1.17.1
+  - matplotlib=3.10.8

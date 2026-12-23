@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or the case-level table, please cite the software/data record and the paper."
+title: "K-LDCT: analysis code and de-identified case-level metrics for 2100 clinical low-dose chest CT examinations"
+type: dataset
+version: "1.0.0"
+# date-released: FILL (YYYY-MM-DD, the day you publish the release)
+license: "CC-BY-4.0"            # data; code is MIT (see LICENSE and README)
+repository-code: "https://github.com/buiha0936/K-LDCT"
+# doi: FILL (Zenodo version DOI, 10.5281/zenodo.XXXXXXX)
+authors:
+  - family-names: "Bui"
+    given-names: "Ha Ngoc"
+    # orcid: FILL (https://orcid.org/xxxx-xxxx-xxxx-xxxx), only if you have one
+    # affiliation: FILL
+    # email: FILL
+keywords:
+  - low-dose CT
+  - lung cancer screening
+  - size-specific dose estimate
+  - noise power spectrum
+  - Noise2Void
+  - BM3D
+preferred-citation:
+  type: article
+  title: "Size-dependent noise, noise texture, and Noise2Void and BM3D denoising in a clinical low-dose chest CT dataset of 2100 patients from a lung cancer screening program in Vietnam"
+  authors:
+    - family-names: "Bui"
+      given-names: "Ha Ngoc"
+  journal: "Journal of Applied Clinical Medical Physics"
+  year: 2026
+  # doi: FILL (paper DOI when assigned; authors list of the paper to be completed by the corresponding author)
+  # status: in-review

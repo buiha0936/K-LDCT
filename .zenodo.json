@@ -1,0 +1,16 @@
+{
+  "title": "K-LDCT: analysis code and de-identified case-level metrics for 2100 clinical low-dose chest CT examinations",
+  "upload_type": "dataset",
+  "description": "<p>Python code and a de-identified case-level table (one row per examination, n = 2100, case codes assigned at random) behind the manuscript on dose, body size (water-equivalent diameter), size-specific dose estimate, noise, noise power spectrum and Noise2Void/BM3D denoising in the K-LDCT chest low-dose CT dataset. No CT images are included; images can be shared for academic purposes on formal request to the corresponding author, subject to ethics committee approval and a data use agreement.</p><p>Licences: code MIT, table and data dictionary CC BY 4.0.</p>",
+  "creators": [
+    { "name": "Bui, Ha Ngoc" }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "keywords": ["low-dose CT", "lung cancer screening", "SSDE", "noise power spectrum", "Noise2Void", "BM3D"],
+  "related_identifiers": [
+    { "identifier": "https://github.com/buiha0936/K-LDCT", "relation": "isSupplementTo", "scheme": "url" }
+  ],
+  "notes": "Fill before publishing: creators' affiliation and ORCID (only if you have them), publication date, and the paper DOI (add as related identifier, relation isSupplementTo, scheme doi) once assigned."
+}

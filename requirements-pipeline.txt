@@ -1,0 +1,17 @@
+# Image pipeline (code/deid_convert, dose_size, noise_nps_denoise, training, ...). Needs image data that are NOT released.
+# Versions as run on the analysis server (conda env "nnunet" / "nnunet_totalseg"), taken from the project notes; "?" = not logged.
+python==3.11.15
+numpy==2.4.3
+scipy==1.17.1
+pandas==2.3.3
+scikit-image==0.26.0
+matplotlib==3.10.8
+nibabel==5.4.2          # 5.3.3 in the local env used for the CSV check
+torch==2.10.0           # CUDA 12.8 build
+nnunetv2==2.6.4
+TotalSegmentator==2.18.0
+bm3d==4.0.3
+PyWavelets==?
+statsmodels==?          # used by code/revision_analyses (HC3 regression); version not logged
+pydicom==3.0.2          # for part of the conversions; the version for the rest was not logged
+SimpleITK==2.5.3
